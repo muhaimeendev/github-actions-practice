@@ -14,7 +14,7 @@ jobs:
 #1st job give indentation
   say-hello:
     #creates an ephemeral container with ubuntu running 
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-22.04
     #That ephemeral container will have steps to execute; hence, name those steps and use run:  run has the command
 #steps
     steps:
