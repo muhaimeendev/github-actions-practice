@@ -2,7 +2,7 @@
 #checking linter installation
 #checking linter working
 num = 12
-
+earthworm
 # To take input from the user
 # num = int(input("Display multiplication table of? "))
 
