@@ -1,6 +1,7 @@
 # Multiplication table (from 1 to 10) in Python
 #checking linter installation
 #checking linter working
+#commenting to see if python has installed
 num = 12
 
 # To take input from the user
